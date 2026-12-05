@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.5" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#7a1f3d"/>
+    </linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1200" height="260"/></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+      .n{font-size:60px;font-weight:700;fill:#fff;letter-spacing:-1px;animation:in 1.2s .2s ease-out both}
+      .d{font-size:20px;font-weight:500;fill:#e9e4ff;letter-spacing:3px;animation:in 1.2s .7s ease-out both}
+      .w1{animation:drift 9s linear infinite}
+      .w2{animation:drift 14s linear infinite reverse}
+      @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="260" fill="url(#g)"/>
+    <path class="w1" fill="url(#w)" d="M0 200 Q150 160 300 200 T600 200 T900 200 T1200 200 T1500 200 T1800 200 V260 H0Z"/>
+    <path class="w2" fill="#0d1117" fill-opacity="0.35" d="M0 225 Q150 195 300 225 T600 225 T900 225 T1200 225 T1500 225 T1800 225 V260 H0Z"/>
+    <text class="t n" x="600" y="118" text-anchor="middle">Ángel de Gabriel</text>
+    <text class="t d" x="600" y="160" text-anchor="middle">FRONTEND · WEB &amp; MOBILE · ANIMACIONES WEB</text>
+  </g>
+</svg>
