@@ -1,12 +1,12 @@
 <!-- ============ BANNER ============ -->
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Ángel de Gabriel · Frontend · Web & Mobile · Animaciones web"/>
+  <img src="assets/banner.svg" width="100%" alt="Ángel de Gabriel · Ingeniería de Software · Web & Móvil · Full Stack"/>
 </p>
 
 <!-- ============ TEXTO QUE SE ESCRIBE ============ -->
 <p align="center">
   <a href="https://github.com/AngelDeGabriel">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Creo+experiencias+web+interactivas+%E2%9C%A8;Animaciones+con+scroll%2C+arrastre+y+canvas;Apps+web+y+m%C3%B3viles+con+Ionic+y+Laravel;Desarrollo+asistido+con+IA+%E2%9A%A1" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Estudiante+de+Ingenier%C3%ADa+en+Desarrollo+de+Software+%F0%9F%8E%93;Apps+web+y+m%C3%B3viles+de+principio+a+fin+%F0%9F%93%B1;Backend+con+PHP%2C+Laravel+y+MongoDB+%E2%9A%99%EF%B8%8F;Experiencias+web+interactivas+y+animaciones+%E2%9C%A8;Desarrollo+asistido+con+IA+%E2%9A%A1" alt="typing"/>
   </a>
 </p>
 
@@ -25,17 +25,21 @@
 const angel = {
   nombre:     "Ángel de Gabriel Aparicio Maldonado",
   carrera:    "Ingeniería en Desarrollo y Gestión de Software · UTGZ",
-  enfoque:    ["Frontend", "Animaciones web", "Apps web y móviles"],
-  meGusta:    "convertir ideas visuales en experiencias interactivas",
-  trabajoCon: ["código limpio", "IA como copiloto", "edición de video"],
+  enfoque:    ["Desarrollo web full stack", "Apps móviles", "Bases de datos", "Experiencias interactivas"],
+  meGusta:    "llevar una idea desde el diseño hasta un sistema funcionando",
+  trabajoCon: ["código limpio", "trabajo en equipo", "IA como copiloto", "edición de video"],
   idiomas:    { español: "nativo", inglés: "B2" },
-  ahora:      "construyendo una biblioteca de animaciones web reutilizables 🧩",
+  ahora:      "aprendiendo cada semestre y construyendo proyectos reales 🚀",
 };
 ```
 
 ---
 
-## 🚀 Proyecto destacado
+## 🚀 Proyectos
+
+### 🌿 Gaya Calidad *(proyecto en equipo)*
+Sistema **web y móvil** para digitalizar los registros del área de beneficiado de **Gaya Vainilla y Especias**: del registro en papel a datos organizados y accesibles desde cualquier dispositivo.
+<!-- Agrega aquí las tecnologías que usaron, por ejemplo: Ionic · Laravel · MongoDB -->
 
 <table>
 <tr>
@@ -55,28 +59,31 @@ Tienda en línea con una página de producto donde la prenda **gira 360° al arr
 </td>
 <td width="45%" align="center">
 
-<!-- Graba un GIF del giro 360° y súbelo a este repositorio como assets/celesy-360.gif -->
 <img src="assets/celesy-360.gif" width="260" alt="Giro 360° de CELESY"/>
 
 </td>
 </tr>
 </table>
 
-### 🌿 Gaya Calidad *(proyecto en equipo)*
-Sistema **web y móvil** para digitalizar los registros del área de beneficiado de **Gaya Vainilla y Especias**.
-
 ---
 
 ## 🛠️ Tecnologías
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mongodb,ionic&theme=dark" alt="lenguajes"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,netlify,pr&theme=dark" alt="herramientas"/>
-</p>
+<table align="center">
+<tr>
+  <td align="center"><b>Frontend</b><br/><br/><img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="frontend"/></td>
+  <td align="center"><b>Backend</b><br/><br/><img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" alt="backend"/></td>
+  <td align="center"><b>Móvil</b><br/><br/><img src="https://skillicons.dev/icons?i=ionic&theme=dark" alt="móvil"/></td>
+</tr>
+<tr>
+  <td align="center"><b>Bases de datos</b><br/><br/><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="bases de datos"/></td>
+  <td align="center"><b>Herramientas</b><br/><br/><img src="https://skillicons.dev/icons?i=git,github,vscode,linux,netlify&theme=dark" alt="herramientas"/></td>
+  <td align="center"><b>Multimedia</b><br/><br/><img src="https://skillicons.dev/icons?i=pr&theme=dark" alt="multimedia"/></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GeneXus-básico-302b63?style=flat-square" alt="GeneXus"/>
+  <img src="https://img.shields.io/badge/GeneXus-low--code-302b63?style=flat-square" alt="GeneXus"/>
   <img src="https://img.shields.io/badge/Claude_Code-desarrollo_con_IA-7a1f3d?style=flat-square" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/ffmpeg-video-0f0c29?style=flat-square&logo=ffmpeg&logoColor=white" alt="ffmpeg"/>
   <img src="https://img.shields.io/badge/Canvas_·_Web_Animations_API-animación-302b63?style=flat-square" alt="Animación"/>
