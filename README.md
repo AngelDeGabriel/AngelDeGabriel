@@ -1,6 +1,6 @@
 <!-- ============ BANNER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:7a1f3d&text=%C3%81ngel%20de%20Gabriel&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Frontend%20%C2%B7%20Web%20%26%20Mobile%20%C2%B7%20Animaciones%20web&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="banner"/>
+  <img src="assets/banner.svg" width="100%" alt="Ángel de Gabriel · Frontend · Web & Mobile · Animaciones web"/>
 </p>
 
 <!-- ============ TEXTO QUE SE ESCRIBE ============ -->
@@ -121,5 +121,5 @@ Sistema **web y móvil** para digitalizar los registros del área de beneficiado
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7a1f3d,50:302b63,100:0f0c29&section=footer" width="100%" alt="footer"/>
+  <img src="assets/footer.svg" width="100%" alt=""/>
 </p>
